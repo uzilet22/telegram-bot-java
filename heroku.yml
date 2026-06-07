@@ -1,0 +1,3 @@
+build:
+  docker:
+    bot-poll: /build/docker/Dockerfile
